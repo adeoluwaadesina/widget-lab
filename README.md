@@ -9,6 +9,7 @@ Widgets can't be shared directly yet, so each one is published as a **prompt car
 | Widget | What it does | Data | Uses Claude after setup |
 |---|---|---|---|
 | [Ship Log](cards/ship-log.md) | One tap a day when you ship something. Watch the streak grow. | On-device | No |
+| [AI Loop](cards/ai-loop.md) | The day's biggest story in your field, and which buzzwords are rising. | Web search by Claude, archive in Google Drive | Yes, once a day |
 
 More cards are on the way.
 
