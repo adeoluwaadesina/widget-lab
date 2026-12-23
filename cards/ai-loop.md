@@ -34,11 +34,11 @@ Copy this into Claude on your phone (the newest Claude app):
 >
 > It shows the single most important story first, chosen for [someone building AI agents]. Below it, up to 11 more headlines I can page through: [AI] first, then other big [tech] news, with 1 or 2 stories from [Africa]. Give each a small topic icon: [Agents, Models, Chips, Money, Jobs, Policy, Africa, Tech]. Tapping a headline opens the article.
 >
-> One button: a chart icon that switches to trends. Trends shows 4 terms or roles to watch, new coinages first, then [agentic engineering, harness engineering, forward deployed engineer]. Next to each, show a slim bar and how many saved stories used it in the last 7 days.
+> One button: a chart icon that switches to trends. Trends always shows the same 4 terms or roles, so I can compare weeks: [forward deployed engineer, harness engineering, goal drift, loop engineering]. Next to each, show a slim bar and how many saved stories used it in the last 7 days.
 >
 > Data: a scheduled task that runs every morning at about [7 AM, my time zone] and searches the web. Use only stories from the last 24 hours, check the dates, and only link to pages it actually opened.
 >
-> Archive: each run also saves one dated JSON file to a [Google Drive] folder called "[AI Loop Archive]". Save every story with its source, date, link and terms. Save every [funding round or acquisition] with who paid, who received, the amount, the type, the date and the link. Never change or delete older files.
+> Archive: each run also saves one dated JSON file to a [Google Drive] folder called "[AI Loop Archive]". Save every story with its source, date, link and terms. Save every [funding round or acquisition] with who paid, who received, the amount, the type, the date, the link and whether it is agreed or still in talks. Also note up to 3 new [AI] terms from the day's news. Never change or delete older files.
 >
 > If a run fails, keep the last news and show how old it is.
 >
